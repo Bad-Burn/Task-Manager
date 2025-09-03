@@ -1,0 +1,8 @@
+C:\Users\jacob\OneDrive\Documents\SharpDevelop Projects\TaskManager\TaskManager\obj\Debug\TaskManager.csprojResolveAssemblyReference.cache
+C:\Users\jacob\OneDrive\Documents\SharpDevelop Projects\TaskManager\TaskManager\obj\Debug\TaskManager.Form1.resources
+C:\Users\jacob\OneDrive\Documents\SharpDevelop Projects\TaskManager\TaskManager\obj\Debug\TaskManager.csproj.GenerateResource.Cache
+C:\Users\jacob\OneDrive\Documents\SharpDevelop Projects\TaskManager\TaskManager\bin\Debug\TaskManager.exe.config
+C:\Users\jacob\OneDrive\Documents\SharpDevelop Projects\TaskManager\TaskManager\bin\Debug\TaskManager.exe
+C:\Users\jacob\OneDrive\Documents\SharpDevelop Projects\TaskManager\TaskManager\bin\Debug\TaskManager.pdb
+C:\Users\jacob\OneDrive\Documents\SharpDevelop Projects\TaskManager\TaskManager\obj\Debug\TaskManager.exe
+C:\Users\jacob\OneDrive\Documents\SharpDevelop Projects\TaskManager\TaskManager\obj\Debug\TaskManager.pdb
